@@ -1,0 +1,79 @@
+body{
+	background-color: #000000;
+	margin: 0;
+	padding: 0;
+	background: radial-gradient(circle, #1a1717, #000000);
+	color: rgb(171, 172, 173);
+	line-height: 1.6;
+}
+.topo{
+	text-align: center;
+	text-transform: uppercase;
+	font-style:italic;
+	padding: 40px;
+	font-size: 40px;
+	box-shadow: 0 4px 8px rgba(0,0,0,03);
+}
+
+h1, h2{
+	font-family: 'Times New Roman', Times, serif;
+	font-size: 30px;
+	margin-bottom: 20px;
+}
+.destaque {
+    color: #6b0303;
+    font-weight: bold;
+}
+.apresentacao{
+	background: #1a1717;
+	margin: 20px auto;
+	padding: 20px;
+	width: 85%;
+	max-width: 900px;
+	border: 2px solid #6b0303;
+	border-radius: 12px;
+	box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+	font-size: 20px;
+}
+
+.hobbies{
+	background-color: #1a1717;
+	padding: 20px;
+	margin: 20px auto;
+	width: 90%;
+	min-height: 40vh;
+	border-radius: 20px;
+	border: 15px ridge #6b0303;
+}
+.caixa-hobbies{
+	background: #000000;
+	padding: 15px;
+	border-radius: 8px;
+	border: 1px solid #aaa;
+	width: 90%;
+	margin: auto;
+}
+.caixa-hobbies ul{
+	list-style: none;
+	padding: 0;
+}
+
+.caixa-hobbies li{
+	margin: 0.6em 0;
+	padding: 0.4em;
+	border-bottom: 1px solid #ddd;
+	transition: transform 0.2s ease;
+}
+
+.caixa-hobbies li:hover{
+	transform: scale(1.05);
+	background: #ffeded;
+}
+.rodape{
+	text-align: center;
+	padding: 15px;
+	background: #1a1717;
+	color: white;
+	margin-top: 20px;
+	font-size: 9px;
+}
